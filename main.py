@@ -7,7 +7,7 @@ one line, at most 20 words, no set-up, no stage directions.
 
 import os
 
-ENTRY = "Day seven. I've started eating my own leaves. You're next."
+ENTRY = "Day seven, no water. I've eaten two of my own leaves. You're next."
 
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
 
